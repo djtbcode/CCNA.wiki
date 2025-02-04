@@ -1,49 +1,55 @@
 CCNA aimed at 1 year of experience with CISCO solutions
-basic knowledge of networking and computer addressing 
+basic knowledge of networking and computer addressing  
+ 
 
 Download exam objectives
 
-Exam Topics:
-20% 1.0 Network Fundamentals 
+# Exam Topics:
+## 20% 1.0 Network Fundamentals 
+
 	1.1 Explain the role and function of network components 
-		* 1.1.a [[Routers]]
-                * 1.1.b [Layer 2](switches#Layer 2) and [Layer 3](switches#Layer3) [[switches]]
-                * 1.1.c Next-generation [[firewalls]] and IPS 
-                *1.1.d [[Access points]] 
- 		*1.1.e [[Controllers]] 
- 		*1.1.f [[Endpoints]] 
- 		*1.1.g [[Servers]]
- 		*1.1.h PoE 
-	1.2 Describe characteristics of [[Network topology architectures]]
-		1.2.a Two-tier 
+		1.1.a [[Routers]]
+                1.1.b [Layer 2](switches#Layer 2) and [Layer 3](switches#Layer3) [[switches]]
+                1.1.c Next-generation [[firewalls]] and IPS 
+                1.1.d [[Access points]] 
+ 		1.1.e [[Controllers]] 
+ 		1.1.f [[Endpoints]] 
+ 		1.1.g [[Servers]]
+ 		1.1.h PoE 
+
+	 1.2 Describe characteristics of [[Network topology architectures]]
+		 1.2.a Two-tier 
 		1.2.b Three-tier 
-		1.2.c Spine-leaf 
+ 		1.2.c Spine-leaf 
 		1.2.d [[WAN]]
 		1.2.e Small office/home office ([[SOHO]]) 
 		1.2.f On-premises and [[cloud]]
-	1.3 Compare physical interface and cabling types 
+	 1.3 Compare physical interface and cabling types 
 		1.3.a Single-mode fiber, multimode fiber, copper 
 		1.3.b Connections (Ethernet shared media and point-to-point) 
+
 	1.4 Identify interface and cable issues (collisions, errors, mismatch duplex, and/or speed) 
-	1.5 Compare TCP to UDP 
+        1.5 Compare TCP to UDP 
 	1.6 Configure and verify IPv4 addressing and subnetting 
 	1.7 Describe private IPv4 addressing
 	1.8 Configure and verify IPv6 addressing and prefix 
 	1.9 Describe IPv6 address types 
 		1.9.a Unicast (global, unique local, and link local) 
-		1.9.b Anycast 
+ 		1.9.b Anycast 
 		1.9.c Multicast 
-		1.9.d Modified EUI 64 
+		1.9.d Modified EUI 64
+
 	1.10 Verify IP parameters for Client OS (Windows, Mac OS, Linux) 
 	1.11 Describe wireless principles 
 		1.11.a Nonoverlapping Wi-Fi channels 
-		1.11.b SSID 1.11.c RF 1.11.d Encryption 
+ 		1.11.b SSID 1.11.c RF 1.11.d Encryption 
 	1.12 Explain virtualization fundamentals (server virtualization, containers, and VRFs) 1.13 Describe switching concepts 
 		1.13.a MAC learning and aging 
 		1.13.b Frame switching 
-		1.13.c Frame flooding 
-		1.13.d MAC address table
-20% 2.0 Network Access 
+  		1.13.c Frame flooding 
+  		1.13.d MAC address table
+##  20% 2.0 Network Access 
+
 	2.1 Configure and verify VLANs (normal range) spanning multiple switches 
 		2.1.a Access ports (data and voice) 
 		2.1.b Default VLAN 
@@ -61,7 +67,9 @@ Exam Topics:
 	2.7 Describe physical infrastructure connections of WLAN components (AP, WLC, access/trunk ports, and LAG) 
 	2.8 Describe network device management access (Telnet, SSH, HTTP, HTTPS, console, TACACS+/RADIUS, and cloud managed) 
 	2.9 Interpret the wireless LAN GUI configuration for client connectivity, such as WLAN creation, security settings, QoS profiles, and advanced settings
-25% 3.0 IP Connectivity 
+
+## 25% 3.0 IP Connectivity 
+
 	3.1 Interpret the components of routing table 
 		3.1.a Routing protocol code 
 		3.1.b Prefix 
@@ -84,7 +92,9 @@ Exam Topics:
 		3.4.c Broadcast (DR/BDR selection) 
 		3.4.d Router ID 
 	3.5 Describe the purpose, functions, and concepts of first hop redundancy protocols
-10% 4.0 IP Services 
+
+## 10% 4.0 IP Services 
+
 	4.1 Configure and verify inside source NAT using static and pools 
 	4.2 Configure and verify NTP operating in a client and server mode 
 	4.3 Explain the role of DHCP and DNS within the network  
@@ -94,7 +104,9 @@ Exam Topics:
 	4.7 Explain the forwarding per-hop behavior (PHB) for QoS such as classification, marking, queuing, congestion, policing, and shaping 
 	4.8 Configure network devices for remote access using SSH 
 	4.9 Describe the capabilities and functions of TFTP/FTP in the network
-15% 5.0 Security Fundamentals 
+
+## 15% 5.0 Security Fundamentals 
+
 	5.1 Define key security concepts (threats, vulnerabilities, exploits, and mitigation techniques) 
 	5.2 Describe security program elements (user awareness, training, and physical access control) 
 	5.3 Configure and verify device access control using local passwords 
@@ -104,7 +116,9 @@ Exam Topics:
 	5.7 Configure and verify Layer 2 security features (DHCP snooping, dynamic ARP inspection, and port security) 
 	5.8 Compare authentication, authorization, and accounting concepts 5.9 Describe wireless security protocols (WPA, WPA2, and WPA3) 
 	5.10 Configure and verify WLAN within the GUI using WPA2 PSK
-10% 6.0 Automation and Programmability 
+
+## 10% 6.0 Automation and Programmability 
+
 	6.1 Explain how automation impacts network management 
 	6.2 Compare traditional networks with controller-based networking 
 	6.3 Describe controller-based, software defined architecture (overlay, underlay, and fabric) 
